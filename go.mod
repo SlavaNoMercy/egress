@@ -197,3 +197,5 @@ require (
 	google.golang.org/genproto/googleapis/api v0.0.0-20261005182115-fad411399dd8 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261005182115-fad411399dd8 // indirect
 )
+
+replace github.com/livekit/protocol => github.com/SlavaNoMercy/protocol v0.0.0-20261214193907-6b1d38de0b70
