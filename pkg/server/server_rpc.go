@@ -54,6 +54,10 @@ func (s *Server) StartEgress(ctx context.Context, req *rpc.StartEgressRequest) (
 		s.activeRequests.Dec()
 		return nil, errors.ErrShuttingDown
 	}
+	if err := validateIdempotencyKey(req); err != nil {
+		s.activeRequests.Dec()
+		return nil, err
+	}
 	if s.AlreadyExists(req.EgressId) {
 		s.activeRequests.Dec()
 		return nil, errors.ErrEgressAlreadyExists
@@ -106,6 +110,17 @@ func (s *Server) StartEgress(ctx context.Context, req *rpc.StartEgressRequest) (
 	default:
 		return p.Info, nil
 	}
+}
+
+func validateIdempotencyKey(req *rpc.StartEgressRequest) error {
+	request, ok := req.Request.(*rpc.StartEgressRequest_Egress)
+	if !ok {
+		return nil
+	}
+	if request.Egress == nil || req.IdempotencyKey == "" || req.IdempotencyKey != request.Egress.GetIdempotencyKey() {
+		return errors.ErrInvalidInput("idempotencyKey")
+	}
+	return nil
 }
 
 func (s *Server) launchProcess(req *rpc.StartEgressRequest, info *livekit.EgressInfo) error {

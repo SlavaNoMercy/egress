@@ -54,6 +54,8 @@ github.com/Microsoft/go-winio v0.6.3-0.20251027160822-ad3df93bed29 h1:0kQAzHq8vL
 github.com/Microsoft/go-winio v0.6.3-0.20251027160822-ad3df93bed29/go.mod h1:ZWa7ssZJT30CCDGJ7fk/2SBTq9BIQrrVjrcss0UW2s0=
 github.com/Shopify/toxiproxy/v2 v2.12.0 h1:d1x++lYZg/zijXPPcv7PH0MvHMzEI5aX/YuUi/Sw+yg=
 github.com/Shopify/toxiproxy/v2 v2.12.0/go.mod h1:R9Z38Pw6k2cGZWXHe7tbxjGW9azmY1KbDQJ1kd+h7Tk=
+github.com/SlavaNoMercy/protocol v0.0.0-20261214193907-6b1d38de0b70 h1:hP2M+vGyw1GWiVvXj6O+IEp4sRDlFwOdJeSleP7lchg=
+github.com/SlavaNoMercy/protocol v0.0.0-20261214193907-6b1d38de0b70/go.mod h1:ECaMnMnvv3DbXPvgn6177D6InL8JqRbz9Fnvu1Femns=
 github.com/aliyun/aliyun-oss-go-sdk v3.0.2+incompatible h1:8psS8a+wKfiLt1iVDX79F7Y6wUM49Lcha2FMXt4UM8g=
 github.com/aliyun/aliyun-oss-go-sdk v3.0.2+incompatible/go.mod h1:T/Aws4fEfogEE9v+HPhhw+CntffsBHJ8nXQCwKr0/g8=
 github.com/andybalholm/brotli v1.2.2 h1:HzTuoo2ErYQqf5qvcJInB8uvqSVxRttzkFexPWtnceM=
@@ -284,8 +286,6 @@ github.com/livekit/media-sdk v0.1.1 h1:d0glitmWU5ncIgsW/6wG4Q4iOEcpwINGl85mQjwnK
 github.com/livekit/media-sdk v0.1.1/go.mod h1:TuYRjSepaakL6ATsM9V2VMuksewW1PlhA32BG7Pxty0=
 github.com/livekit/mediatransportutil v0.0.0-20261031130836-5b63b1f53a6c h1:p8S6cqXog/MLJUNFmd1bDa2bDGXLSh0cCIUVr+yl2Ew=
 github.com/livekit/mediatransportutil v0.0.0-20261031130836-5b63b1f53a6c/go.mod h1:/T+BvdqiQN7mYJJk5EFFqbdbe7yBAvR8Ilx5kMVzT4M=
-github.com/livekit/protocol v1.56.1-0.20261210222742-182f8116aa23 h1:H8RmdaI+Fh1bweFuaKS7gJgCjmGehIa41JDxL05/uLM=
-github.com/livekit/protocol v1.56.1-0.20261210222742-182f8116aa23/go.mod h1:ECaMnMnvv3DbXPvgn6177D6InL8JqRbz9Fnvu1Femns=
 github.com/livekit/psrpc v0.8.2 h1:7tbkhBJoYlK5Csfkdv1XYbZjyAQeaEZgupvIXNCv7Dc=
 github.com/livekit/psrpc v0.8.2/go.mod h1:6KnU8vULoizX0Er9NNfeKJDV8ug87j3fuo19M0bhj6Q=
 github.com/livekit/server-sdk-go/v2 v2.19.1-0.20261112154422-d28786dd4099 h1:WXTv1Dw1rzS3vNRKHRL5QIyAEcbgE/tTOPUsQond9Cg=
